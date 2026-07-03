@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>IITK Campus Simulator v5 - Event Log Edition</title>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/PapaParse/5.4.1/papaparse.min.js"></script>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+    <header>
+        <div class="stat-group" id="survival-stats"></div>
+        <div class="stat-group" id="resume-stats"></div>
+    </header>
+
+    <main>
+        <section id="narrative-panel">
+            <h2 id="current-phase">System Booting...</h2>
+            <p id="phase-vibe" style="color: var(--text-muted); font-style: italic; margin-top: 10px;"></p>
+            <hr style="margin: 20px 0; border-color: #333;">
+            <div id="event-log"></div>
+        </section>
+
+        <section id="board-panel">
+            <h2>Welcome to IITK</h2>
+            <p style="margin-top: 10px; color: var(--text-muted);">Initializing MVC Architecture...</p>
+        </section>
+
+        <section id="social-panel">
+            <h2>Your Network</h2>
+            <p style="font-size: 0.9em; color: var(--text-muted); margin-bottom: 15px;">Passive Engine</p>
+            <div id="active-connections"></div>
+        </section>
+    </main>
+
+    <footer>
+        <div id="time-tracker" style="font-size: 1.2em; font-weight: bold;"></div>
+        <div>
+            <button id="btn-next-phase" onclick="CampusSimulator.nextPhase()" style="padding: 10px 20px; cursor: pointer; background: var(--accent-blue); color: white; border: none; border-radius: var(--border-radius); font-weight: bold;">Next Phase</button>
+        </div>
+    </footer>
+
+
+    <script src="js/state.js"></script>
+    <script src="js/logic.js"></script>
+    <script src="js/ui.js"></script>
+    <script src="js/controller.js"></script>
+    <script src="js/csvLoader.js"></script>
+    <script src="js/game.js"></script>
+
+    
+</body>
+</html>
